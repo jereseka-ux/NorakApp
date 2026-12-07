@@ -1,5 +1,2 @@
-Serve a plain-text file at https://norak-main.vercel.app/validation-key.txt whose entire content is:
 
 467cfcc27175828edf29be095d322b6b55a91c6758eb76b5cbccd06bc75b5a123c20f305605239f561d7c86439978f404780497ad1c654945bb9b939bcfaae38
-
-Then redeploy the app so Pi can verify that I own this domain.
